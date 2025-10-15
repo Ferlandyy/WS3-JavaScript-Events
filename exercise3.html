@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Exercise 3 - Named Functions</title>
+</head>
+<body>
+  <h1>Named Function Demo</h1>
+  <p>What is the name of your browser?</p>
+  <button onclick="showBrowserInfo()">Try it</button>
+  <p id="demo"></p>
+
+  <script>
+    function showBrowserInfo() {
+      document.getElementById('demo').innerHTML =
+        "Browser Name: " + navigator.appName +
+        "<br>Code Name: " + navigator.appCodeName;
+    }
+  </script>
+</body>
+</html>

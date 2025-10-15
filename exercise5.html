@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Exercise 5 - Dynamic Listeners</title>
+</head>
+<body>
+  <h1 id="myH1" style="cursor: pointer;">Click me!</h1>
+  <button id="removeBtn">Remove Listener</button>
+
+  <script>
+    const element = document.getElementById('myH1');
+
+    function sayHello() {
+      alert("Hello World!");
+    }
+
+    element.addEventListener("click", sayHello);
+
+    function removeListener() {
+      element.removeEventListener("click", sayHello);
+      alert("Click listener removed!");
+      console.log("Listener removed!");
+    }
+    document.getElementById('removeBtn').addEventListener('click', removeListener);
+  </script>
+</body>
+</html>

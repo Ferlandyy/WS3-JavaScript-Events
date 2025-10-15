@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Exercise 6 - Multiple Listeners</title>
+</head>
+<body>
+  <button id="multiBtn">Click for Multiple</button>
+
+  <script>
+    var element = document.getElementById('multiBtn');
+
+    element.onclick = function() { alert('Second!'); };
+
+    element.addEventListener('click', function() { alert('Third!'); });
+    element.addEventListener('click', function() { alert('Fourth!'); });
+  </script>
+</body>
+</html>
